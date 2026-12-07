@@ -577,6 +577,15 @@
   },
   "projects": [
     {
+      "id": "1796610106587",
+      "title": "피장파장의오류",
+      "genre": "Musical",
+      "role": "Lighting Programmer",
+      "location": "브릭스씨어터",
+      "year": "2026",
+      "images": []
+    },
+    {
       "id": "1794802924898",
       "title": "[한국무용] 나의 주사위는 던져졌다",
       "genre": "Dance",
