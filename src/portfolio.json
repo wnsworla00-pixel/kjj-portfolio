@@ -577,6 +577,15 @@
   },
   "projects": [
     {
+      "id": "1796793076662",
+      "title": "보물찾기",
+      "genre": "Theatre",
+      "role": "Lighting Director",
+      "location": "울산대학교",
+      "year": "2026",
+      "images": []
+    },
+    {
       "id": "1796610106587",
       "title": "피장파장의오류",
       "genre": "Musical",
