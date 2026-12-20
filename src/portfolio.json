@@ -577,6 +577,24 @@
   },
   "projects": [
     {
+      "id": "1797788811068",
+      "title": "야끼니꾸 드래곤 [밀양영화고]",
+      "genre": "Theatre",
+      "role": "Lighting Designer",
+      "location": "밀양아리랑센터 대극장",
+      "year": "2026",
+      "images": []
+    },
+    {
+      "id": "1797788801254",
+      "title": "1945 [밀양영화고]",
+      "genre": "Theatre",
+      "role": "Lighting Designer",
+      "location": "밀양아리랑센터 대극장",
+      "year": "2026",
+      "images": []
+    },
+    {
       "id": "1796793076662",
       "title": "보물찾기",
       "genre": "Theatre",
