@@ -577,6 +577,24 @@
   },
   "projects": [
     {
+      "id": "1797833481257",
+      "title": "[버츄얼] 천타버스 콘서트",
+      "genre": "Other",
+      "role": "Lighting Designer",
+      "location": "",
+      "year": "2026",
+      "images": []
+    },
+    {
+      "id": "1797833465917",
+      "title": "[버츄얼] 데스롤2",
+      "genre": "Other",
+      "role": "Lighting Designer",
+      "location": "",
+      "year": "2026",
+      "images": []
+    },
+    {
       "id": "1797788811068",
       "title": "야끼니꾸 드래곤 [밀양영화고]",
       "genre": "Theatre",
