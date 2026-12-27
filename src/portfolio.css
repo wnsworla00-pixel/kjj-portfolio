@@ -103,3 +103,24 @@ html:has(body.spring-theme),body.spring-theme,.portfolio-view.spring-theme,.spri
 .project-dialog .thumbnails{gap:10px}
 .project-dialog .thumbnails button{border-radius:8px;overflow:hidden}
 @media(max-width:600px){.project-dialog{border-radius:12px}.gallery-controls{padding:14px 20px;gap:24px}.project-dialog .dialog-info{padding:20px}.project-dialog .dialog-info h2{font-size:20px}.project-dialog .thumbnails button{width:68px;height:50px}}
+
+#visualizer{border-block:1px solid #ffffff18;background:#101212;color:#f4f5f4}
+.viz-layout{max-width:1320px;margin:auto;display:grid;grid-template-columns: minmax(280px, .85fr) 1.55fr;gap:5vw;align-items:center}
+.viz-copy h3{margin:0;font-size:clamp(36px,4vw,62px);letter-spacing:-.055em;line-height:1.12}
+.viz-copy{word-break:keep-all;line-height:1.7}
+.viz-copy p{font-size:clamp(16px,1.2vw,19px);margin:16px 0 26px}
+.viz-copy dt{font-weight:600;font-size:15px}
+.viz-copy dd{font-size:14px;color:#c0c9c6;margin:3px 0 17px}
+.viz-copy small{color:#98aaa4}
+.viz-layout figure{min-width:0;margin:0}
+.viz-layout img{display:block;width:100%;height:auto;aspect-ratio:1080/608}
+.viz-layout figcaption{display:flex;align-items:center;gap:16px;font-size:14px;margin:14px 0}
+.viz-layout figcaption span{font-size:11px;letter-spacing:1.6px;color:var(--amber)}
+.viz-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.viz-strip button{padding:0;background:none;border:0;cursor:pointer;opacity:.68}
+.viz-strip button:hover,.viz-strip button[aria-pressed=true]{opacity:1}
+.viz-strip button[aria-pressed=true]{outline:2px solid var(--amber);outline-offset:1px}
+.viz-strip button:focus-visible{outline:2px solid white;outline-offset:3px}
+@media(max-width:1050px){header .brand span,header .header-note{display:none}header nav{gap:18px}}
+@media(max-width:850px){.viz-layout{grid-template-columns:1fr;gap:24px}.viz-copy{display:contents}.viz-copy h3{text-align:center}.viz-copy p{margin:0;text-align:center}.viz-layout figure{grid-row:3}.viz-copy dl{margin:0}.viz-copy dd:last-child{margin-bottom:0}}
+@media(max-width:580px){header{flex-direction:column;justify-content:center;gap:10px;height:90px;padding-inline:4%}header nav{width:100%;justify-content:space-between;gap:0;font-size:clamp(10px,2.6vw,12px);letter-spacing:.4px;white-space:nowrap}}
