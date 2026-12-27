@@ -41,15 +41,15 @@ export default function PortfolioApp({editor}:{editor?:EditorBridge}){
 }
 
 const scenes = [
-  ['stage', '측광과 역광', '양쪽에서 들어오는 빛과 뒤쪽 조명 사이로 드러나는 군무 대형'],
-  ['shaper', '고보와 셰이퍼', '고보 무늬 위에 셰이퍼로 만든 사각형의 빛 네 개'],
-  ['blue', '워시와 헤이즈', '푸른 워시 조명 아래 헤이즈 속에 드러나는 인물의 윤곽'],
-  ['amber', 'PAR64 디머 효과', '무대 뒤편의 따뜻한 PAR64 조명과 인물 실루엣'],
+  ['amber', 'PAR64 디머 효과', '무대 뒤편의 따뜻한 PAR64 조명과 인물 실루엣', '1uMkhT9o4z84c1hKhcRwvKT7dgilsrxbK'],
+  ['blue', '워시와 헤이즈', '푸른 워시 조명 아래 헤이즈 속에 드러나는 인물의 윤곽', '19QvzULHswWEdNKKmyffZAQK0fR53PYRN'],
+  ['shaper', '고보와 셰이퍼', '고보 무늬 위에 셰이퍼로 만든 사각형의 빛 네 개', '1IvoMSUbP7AvI8BXchJri53hYOSgymI63'],
+  ['stage', '측광과 역광', '양쪽에서 들어오는 빛과 뒤쪽 조명 사이로 드러나는 군무 대형', '1kYy0J1KKjdyPNVpOGG2j0aCWbyfofcfT'],
 ];
 
 function Visualizer() {
   const [index, select] = useState(0);
-  const [key, title, alt] = scenes[index];
+  const [key, title, alt, driveId] = scenes[index];
   return <section id="visualizer" className="section">
     <div className="section-label-row"><h2 className="eyebrow section-label">02 / 3D Visualizer</h2></div>
     <div className="viz-layout">
@@ -64,7 +64,10 @@ function Visualizer() {
         <small>Windows · 한국어 인터페이스</small>
       </div>
       <figure>
-        <img width="1080" height="608" loading="lazy" src={'/visualizer/'+key+'.webp'} alt={alt}/>
+        <a style={{display:"block",position:"relative"}} href={'https://drive.google.com/file/d/'+driveId+'/view?usp=drive_link'} target="_blank" rel="noopener noreferrer" aria-label={title+' 고화질 원본 보기 (새 창)'}>
+          <img width="1080" height="608" loading="lazy" src={'/visualizer/'+key+'.webp'} alt={alt}/>
+          <span style={{display:'flex',alignItems:'center',gap:5,position:'absolute',right:0,top:'calc(100% + 14px)',fontSize:13}}>원본 보기 <ArrowUpRight size={16}/></span>
+        </a>
         <figcaption aria-live="polite"><span>0{index+1} / 04</span>{title}</figcaption>
         <div className="viz-strip">{scenes.map(([id,label],i)=>
           <button type="button" key={id} aria-label={label} aria-pressed={index===i} onClick={()=>select(i)}>
