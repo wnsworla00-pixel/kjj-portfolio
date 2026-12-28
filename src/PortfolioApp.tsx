@@ -76,7 +76,6 @@ function Visualizer() {
       <figure>
         <a style={{display:"block",position:"relative"}} href={'https://drive.google.com/file/d/'+driveId+'/view?usp=drive_link'} target="_blank" rel="noopener noreferrer" aria-label={title+' 고화질 원본 보기 (새 창)'}>
           <img width="1080" height="608" loading="lazy" src={'/visualizer/'+key+'.webp'} alt={alt}/>
-          <span style={{display:'flex',alignItems:'center',gap:5,position:'absolute',right:0,top:'calc(100% + 14px)',fontSize:13}}>원본 보기 <ArrowUpRight size={16}/></span>
         </a>
         <figcaption aria-live="polite"><span>0{index+1} / 04</span>{title}</figcaption>
         <div className="viz-strip">{scenes.map(([id,label],i)=>
