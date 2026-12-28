@@ -50,6 +50,8 @@ const scenes = [
 function Visualizer() {
   const [index, select] = useState(0);
   const [key, title, alt] = scenes[index];
+  const touch = useRef<{x:number;y:number}|null>(null);
+  const step = (delta:number) => select(i => (i + delta + scenes.length) % scenes.length);
   return <section id="visualizer" className="section">
     <div className="section-label-row"><h2 className="eyebrow section-label">02 / 3D Visualizer</h2></div>
     <div className="viz-layout">
@@ -74,12 +76,32 @@ function Visualizer() {
         </div>
       </div>
       <figure>
-        <img width="1080" height="608" loading="lazy" src={'/visualizer/'+key+'.webp'} alt={alt}/>
+        <img width="1080" height="608" loading="lazy" src={'/visualizer/'+key+'.webp'} alt={alt}
+          onTouchStart={e=>{
+            const point=e.touches[0];
+            touch.current=e.touches.length===1 ? {x:point.clientX,y:point.clientY} : null;
+          }}
+          onTouchCancel={()=>{touch.current=null}}
+          onTouchEnd={e=>{
+            const start=touch.current;
+            touch.current=null;
+            if(!start || e.touches.length) return;
+            const dx=e.changedTouches[0].clientX-start.x;
+            const dy=e.changedTouches[0].clientY-start.y;
+            if(Math.abs(dx)>Math.max(40,Math.abs(dy)*1.5)) step(dx<0?1:-1);
+          }}/>
         <figcaption aria-live="polite"><span>0{index+1} / 04</span>{title}</figcaption>
-        <div className="viz-strip">{scenes.map(([id,label],i)=>
+        <div className="viz-nav">
+          <button type="button" aria-label="이전 장면" onClick={()=>step(-1)}><ChevronLeft/></button>
+          <div className="viz-strip">{scenes.map(([id,label],i)=>
           <button type="button" key={id} aria-label={label} aria-pressed={index===i} onClick={()=>select(i)}>
             <img loading="lazy" width="1080" height="608" src={'/visualizer/'+id+'.webp'} alt=""/>
           </button>)}</div>
+          <button type="button" aria-label="다음 장면" onClick={()=>step(1)}><ChevronRight/></button>
+        </div>
+        <input className="viz-slider" type="range" min={1} max={scenes.length} value={index+1}
+          aria-label="장면 선택" aria-valuetext={`${index+1} / ${scenes.length} ${title}`}
+          onChange={e=>select(e.currentTarget.valueAsNumber-1)}/>
       </figure>
     </div>
   </section>;
