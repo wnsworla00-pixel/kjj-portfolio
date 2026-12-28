@@ -112,6 +112,9 @@ html:has(body.spring-theme),body.spring-theme,.portfolio-view.spring-theme,.spri
 .viz-copy dt{font-weight:600;font-size:15px}
 .viz-copy dd{font-size:14px;color:#c0c9c6;margin:3px 0 17px}
 .viz-copy small{color:#98aaa4}
+.viz-meta{display:grid;justify-items:start;gap:8px}
+.viz-meta a{display:inline-flex;align-items:center;gap:9px;min-height:44px;color:var(--amber);font-size:16px;font-weight:600}
+.viz-meta a:hover,.viz-meta a:focus-visible{text-decoration:underline;text-underline-offset:4px}
 .viz-layout figure{min-width:0;margin:0}
 .viz-layout img{display:block;width:100%;height:auto;aspect-ratio:1080/608}
 .viz-layout figcaption{display:flex;align-items:center;gap:16px;font-size:14px;margin:14px 0}

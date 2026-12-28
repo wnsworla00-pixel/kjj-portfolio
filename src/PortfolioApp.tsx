@@ -61,7 +61,17 @@ function Visualizer() {
           <dt>빛의 모양과 색</dt><dd>고보로 질감을 만들고 셰이퍼로 빛의 경계를 자릅니다. 일반 조명에는 컬러 필터를 입힙니다.</dd>
           <dt>큐 리허설</dt><dd>grandMA2 프리뷰 또는 Art-Net으로 장면 전환을 맞추고, 여러 시점에서 녹화한 영상을 팀과 공유합니다.</dd>
         </dl>
-        <small>Windows · 한국어 인터페이스</small>
+        <div className="viz-meta">
+          <small>Windows · 한국어 인터페이스</small>
+          <a href="https://www.instagram.com/bhd_3d/" target="_blank" rel="noopener noreferrer" aria-label="@bhd_3d 인스타그램 프로필 (새 창)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <path d="M7 2.5H17L21.5 7V17L17 21.5H7L2.5 17V7Z" strokeLinejoin="round"/>
+              <circle cx="12" cy="12" r="4.25"/>
+              <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/>
+            </svg>
+            @bhd_3d <ArrowUpRight size={16} aria-hidden="true"/>
+          </a>
+        </div>
       </div>
       <figure>
         <a style={{display:"block",position:"relative"}} href={'https://drive.google.com/file/d/'+driveId+'/view?usp=drive_link'} target="_blank" rel="noopener noreferrer" aria-label={title+' 고화질 원본 보기 (새 창)'}>
